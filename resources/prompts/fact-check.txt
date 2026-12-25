@@ -1,0 +1,10 @@
+Ellenőrizd a mellékelt CSV-ben szereplő kérdéseket és válaszokat. Minden sorhoz keress a weben legalább egy megbízható forrást, lehetőleg a megadott URL-től függetlent. Emlékezetből ne dönts.
+
+A status oszlop értéke:
+- verified: megbízható forrás igazolja a választ
+- doubtful: a források ellentmondanak egymásnak, vagy nem találtál megbízható forrást
+- rejected: a válasz téves, vagy több helyes válasz is van
+
+A source_url oszlopba az általad talált legjobb forrás kerüljön, a note oszlopba egy rövid indoklás. Az id, a question, az answer és a tags értékén ne változtass.
+
+Kizárólag a teljes CSV-t add vissza, ugyanazokkal az oszlopokkal, pontosvesszővel elválasztva.

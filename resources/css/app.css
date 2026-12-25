@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@source '../js';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../fonts/FiraSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../fonts/FiraSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+@theme {
+    --font-sans: 'Fira Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer components {
+    .button {
+        @apply cursor-pointer rounded bg-amber-700 px-4 py-2 font-semibold text-white hover:bg-amber-800 disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .button-secondary {
+        @apply cursor-pointer rounded border border-stone-300 bg-white px-4 py-2 font-semibold text-stone-800 hover:bg-stone-100 disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .link {
+        @apply cursor-pointer font-semibold text-amber-800 underline underline-offset-2 hover:text-amber-950;
+    }
+
+    .field {
+        @apply w-full rounded border border-stone-300 bg-white px-3 py-2;
+    }
+
+    .error {
+        @apply text-sm text-red-700;
+    }
+}

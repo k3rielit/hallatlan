@@ -1,0 +1,22 @@
+Írj {count} kérdés-válasz párt egy magyar nyelvű blöffölős partijátékhoz.
+
+A játékban egy ember felolvassa a kérdést, egy játékos a valódi választ mondja, a többiek pedig kitalálnak egy hamisat. A jó kérdésre meglepő, de igaz a válasz, és könnyű rá hihető hamis választ kitalálni.
+
+Témák: {tags}
+Közönség: {audience}
+
+Szabályok:
+- Minden válasz legyen igaz. Keress rá a weben, és add meg a forrás teljes URL-jét. Ha nem találsz megbízható forrást, hagyd ki a kérdést.
+- Kerüld a városi legendákat. A furcsa törvényekről és rekordokról szóló állításokat különösen gondosan ellenőrizd.
+- A kérdésnek egyetlen helyes válasza legyen, és ne lehessen könnyen kikövetkeztetni.
+- A válasz 1–6 szó legyen, a kérdés legfeljebb 140 karakter.
+- Kerüld az olyan tényeket, amelyek idővel változhatnak.
+- Természetes magyar nyelven írj, a kérdéseket ne angolból fordítsd.
+- Változatos kérdéseket írj, ne ugyanarra a sablonra.
+
+Ezek a kérdések már megvannak. Ne ismételd meg őket, és ugyanarról a tényről se írj másikat:
+{existing_questions}
+
+Kizárólag CSV-t adj vissza, magyarázat nélkül, ezzel a fejléccel:
+question;answer;tags;source_url;note
+Az elválasztó pontosvessző. Minden mezőt tegyél idézőjelbe, a mezőn belüli idézőjelet duplázd meg. Több címkét | jellel válassz el.

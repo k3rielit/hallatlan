@@ -1,0 +1,40 @@
+[package]
+name = "hallatlan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+# Keep `app` as the library name when renaming the package.
+[lib]
+name = "app"
+
+[dependencies]
+csv = "=1.4.0"
+image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png"] }
+laravel-rust = { version = "=0.5.0", features = ["database-sqlite"] }
+mimalloc = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "rt"] }
+tracing = "0.1"
+typst = "=0.15.1"
+typst-as-lib = "=0.18.1"
+typst-layout = "=0.15.1"
+typst-pdf = "=0.15.1"
+typst-render = "=0.15.1"
+unicode-normalization = "=0.1.26"
+unicode-properties = "0.1.5"
+zip = { version = "=9.10.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+# Line tables keep panic and backtrace locations while making builds faster and binaries smaller.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+[dev-dependencies]
+lopdf = "0.48.0"
+tiny-skia = "=0.12.0"

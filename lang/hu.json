@@ -1,0 +1,19 @@
+{
+    "Next": "Következő",
+    "Previous": "Előző",
+    "The :attribute field is invalid.": "A(z) :attribute mező értéke érvénytelen.",
+    "The :attribute field is required.": "A(z) :attribute mező kitöltése kötelező.",
+    "The :attribute field must be a file of type: :values.": "A(z) :attribute mezőben csak ilyen típusú fájl adható meg: :values.",
+    "The :attribute field must be a file.": "A(z) :attribute mezőben fájlt kell megadni.",
+    "The :attribute field must be a list.": "A(z) :attribute mezőben listát kell megadni.",
+    "The :attribute field must be a number.": "A(z) :attribute mezőben számot kell megadni.",
+    "The :attribute field must be a string.": "A(z) :attribute mezőben szöveget kell megadni.",
+    "The :attribute field must be a valid ULID.": "A(z) :attribute mezőben érvényes azonosítót kell megadni.",
+    "The :attribute field must be an integer.": "A(z) :attribute mezőben egész számot kell megadni.",
+    "The :attribute field must be true or false.": "A(z) :attribute mező értéke csak igaz vagy hamis lehet.",
+    "The :attribute field must have one of the following extensions: :values.": "A(z) :attribute mezőben csak ilyen kiterjesztésű fájl adható meg: :values.",
+    "The :attribute field must not be greater than :max characters.": "A(z) :attribute mező legfeljebb :max karakter lehet.",
+    "The :attribute field must not be greater than :max kilobytes.": "A(z) :attribute mezőben legfeljebb :max kilobájtos fájl adható meg.",
+    "The given data was invalid.": "A megadott adatok érvénytelenek.",
+    "The selected :attribute is invalid.": "A kiválasztott :attribute érvénytelen."
+}
